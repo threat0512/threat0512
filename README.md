@@ -23,7 +23,6 @@ Building production **conversational AI agents**, **LLM evaluation suites**, and
 | [**legal-contract-simplifier**](https://github.com/threat0512/legal-contract-simplifier) | AI legal contract ambiguity analyzer with RAG, evaluation lab, and prompt lab (Next.js, Flask, PostgreSQL, Ollama). |
 | [**waypace**](https://github.com/threat0512/waypace) | Privacy-first macOS menu-bar focus coach for LeetCode practice (Tauri, Rust, Node.js). |
 
-*Coming soon:* open-source local PR-review & miss-to-eval-case CLI.
 
 ---
 
