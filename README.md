@@ -29,6 +29,6 @@ Building production **conversational AI agents**, **LLM evaluation suites**, and
 
 #### Consulting & Contact
 
-Open to select consulting on **LLM Evals & Conversational AI Agents** (multi-turn agent reliability, Langfuse observability, latency/cost optimization).
+Open to select consulting on **LLM Evals & Conversational AI Agents** (multi-turn agent reliability, observability, latency/cost optimization).
 
 [X (@nite_shh)](https://x.com/nite_shh) · [LinkedIn](https://linkedin.com/in/nitesh-soni0512/) · [niteshsoni0512@gmail.com](mailto:niteshsoni0512@gmail.com)
